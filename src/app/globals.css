@@ -1,0 +1,200 @@
+@import "tailwindcss";
+
+/* Identidade UORT (extraída das landing pages e da apresentação estratégica) */
+@theme {
+  --color-petrol: #0b252c;
+  --color-deep: #0c5e6b;
+  --color-deep-hover: #0a5360;
+  --color-teal: #178c9c;
+  --color-teal-ink: #0e7480;
+  --color-cyan: #00c2cb;
+  --color-pale: #e6f3f5;
+  --color-mist: #f7fafa;
+  --color-ink: #0b252c;
+  --color-muted: #5a6f79;
+  --color-line: #e1ecee;
+  --color-line-strong: #a9d3d9;
+  --color-ok: #2f7a55;
+  --color-ok-soft: #e6f4ec;
+  --color-warn: #9a6a00;
+  --color-warn-soft: #fff4d6;
+  --color-danger: #b0393b;
+  --color-danger-soft: #f9e6e6;
+}
+
+@theme inline {
+  --font-sans: var(--font-body), "Segoe UI", system-ui, sans-serif;
+}
+
+:root {
+  color-scheme: light;
+  --font-display: var(--f-onest);
+  --font-body: var(--f-figtree);
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background: #f3f7f8;
+  color: var(--color-ink);
+  font-family: var(--font-body), "Segoe UI", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Player: sem rolagem, sem seleção, sem cursor */
+.tv-root,
+.tv-root body {
+  overflow: hidden;
+  background: #0b252c;
+  user-select: none;
+}
+
+.font-display {
+  font-family: var(--font-display), "Segoe UI", system-ui, sans-serif;
+}
+
+/* Componentes do painel */
+.card {
+  background: #fff;
+  border: 1px solid var(--color-line);
+  border-radius: 20px;
+  box-shadow: 0 1px 0 rgba(11, 37, 44, 0.02), 0 12px 32px -28px rgba(11, 37, 44, 0.35);
+}
+
+.input {
+  width: 100%;
+  border: 1px solid var(--color-line);
+  background: #fff;
+  border-radius: 12px;
+  padding: 9px 12px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+.input:focus {
+  border-color: var(--color-teal);
+  box-shadow: 0 0 0 3px rgba(23, 140, 156, 0.15);
+}
+textarea.input {
+  resize: vertical;
+  min-height: 70px;
+}
+
+.label {
+  display: block;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--color-muted);
+  margin-bottom: 6px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: 999px;
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.15s, color 0.15s, border-color 0.15s, opacity 0.15s;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.btn-primary {
+  background: var(--color-deep);
+  color: #fff;
+}
+.btn-primary:hover:not(:disabled) {
+  background: var(--color-deep-hover);
+}
+.btn-ghost {
+  background: transparent;
+  color: var(--color-ink);
+  border: 1px solid var(--color-line);
+}
+.btn-ghost:hover:not(:disabled) {
+  background: var(--color-pale);
+  border-color: var(--color-line-strong);
+}
+.btn-danger {
+  background: transparent;
+  color: var(--color-danger);
+  border: 1px solid #efc9c9;
+}
+.btn-danger:hover:not(:disabled) {
+  background: var(--color-danger-soft);
+}
+.btn-sm {
+  padding: 5px 11px;
+  font-size: 13px;
+}
+.icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  color: var(--color-muted);
+  transition: background 0.15s, color 0.15s;
+}
+.icon-btn:hover:not(:disabled) {
+  background: var(--color-pale);
+  color: var(--color-ink);
+}
+.icon-btn:disabled {
+  opacity: 0.35;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border-radius: 999px;
+  padding: 2px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.table {
+  width: 100%;
+  font-size: 14px;
+}
+.table th {
+  text-align: left;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-muted);
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--color-line);
+}
+.table td {
+  padding: 12px;
+  border-bottom: 1px solid var(--color-line);
+  vertical-align: middle;
+}
+.table tr:last-child td {
+  border-bottom: none;
+}
+
+.checker {
+  background-image: linear-gradient(45deg, #eef3f4 25%, transparent 25%), linear-gradient(-45deg, #eef3f4 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #eef3f4 75%), linear-gradient(-45deg, transparent 75%, #eef3f4 75%);
+  background-size: 16px 16px;
+  background-position: 0 0, 0 8px, 8px -8px, -8px 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .admin-shell * {
+    transition: none !important;
+  }
+}

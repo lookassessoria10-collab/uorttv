@@ -1,0 +1,2657 @@
+{
+  "revision": 1,
+  "publishedRevision": 1,
+  "updatedAt": "2026-11-10T12:00:00.000Z",
+  "updatedBy": "Configuração inicial",
+  "basedOnVersion": 1,
+  "data": {
+    "schemaVersion": 1,
+    "settings": {
+      "clinic": {
+        "name": "UORT Ortopedia e Traumatologia",
+        "shortName": "UORT",
+        "tagline": "Movimento em todas as fases da vida.",
+        "institutionalMessage": "Referência em Ortopedia e Traumatologia em Salvador.",
+        "legalName": "",
+        "cnpj": ""
+      },
+      "brand": {
+        "logoColorId": "logo-uort",
+        "logoWhiteId": "logo-uort-branco",
+        "colors": {
+          "petrol": "#0B252C",
+          "deep": "#0C5E6B",
+          "teal": "#178C9C",
+          "cyan": "#00C2CB",
+          "pale": "#E6F3F5",
+          "mist": "#F7FAFA",
+          "ink": "#0B252C"
+        },
+        "fonts": {
+          "display": "Onest",
+          "body": "Figtree"
+        }
+      },
+      "contact": {
+        "phone": "(71) 3011-1719",
+        "phoneE164": "+557130111719",
+        "whatsapp": "(71) 99993-0498",
+        "whatsappNumber": "5571999930498",
+        "whatsappMessage": "Olá! Vi a TV da UORT e gostaria de agendar uma consulta.",
+        "email": ""
+      },
+      "links": {
+        "site": "https://www.uort.com.br/",
+        "instagram": "https://www.instagram.com/clinicauort/",
+        "scheduling": ""
+      },
+      "mainUnitId": "uort-salvador",
+      "medical": {
+        "clinicRegistration": "",
+        "technicalDirector": "",
+        "technicalDirectorCrm": "",
+        "technicalDirectorRqe": "",
+        "showOnPieces": false
+      },
+      "urgentCare": {
+        "name": "Pronto Atendimento Ortopédico",
+        "hours": [
+          {
+            "label": "Segunda a sexta",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "open": "07:00",
+            "close": "19:00"
+          },
+          {
+            "label": "Sábado",
+            "weekdays": [
+              6
+            ],
+            "open": "07:00",
+            "close": "13:00"
+          }
+        ],
+        "exceptions": [],
+        "note": "",
+        "noAppointmentNote": "Não é preciso agendar durante o horário de funcionamento."
+      },
+      "appointments": {
+        "hours": [],
+        "note": "Horário das consultas agendadas: a confirmar com a UORT."
+      },
+      "insurers": [
+        {
+          "id": "asfeb-saude",
+          "name": "ASFEB",
+          "logoMediaId": "convenio-asfeb-saude",
+          "active": true
+        },
+        {
+          "id": "unimed-cnu",
+          "name": "CNU – Central Nacional Unimed",
+          "logoMediaId": "convenio-unimed-cnu",
+          "active": true
+        },
+        {
+          "id": "sulamerica",
+          "name": "SulAmérica",
+          "logoMediaId": "convenio-sulamerica",
+          "active": true
+        },
+        {
+          "id": "proasa",
+          "name": "Proasa",
+          "logoMediaId": "convenio-proasa",
+          "active": true
+        },
+        {
+          "id": "saude-caixa",
+          "name": "Saúde Caixa",
+          "logoMediaId": "convenio-saude-caixa",
+          "active": true
+        },
+        {
+          "id": "postal-saude",
+          "name": "Postal Saúde",
+          "logoMediaId": "convenio-postal-saude",
+          "active": true
+        },
+        {
+          "id": "seguros-unimed",
+          "name": "Seguros Unimed",
+          "logoMediaId": "convenio-seguros-unimed",
+          "active": true
+        },
+        {
+          "id": "geap",
+          "name": "GEAP",
+          "logoMediaId": "convenio-geap",
+          "active": true
+        },
+        {
+          "id": "saude-para-todos",
+          "name": "Cartão Saúde Para Todos",
+          "logoMediaId": "convenio-saude-para-todos",
+          "active": true
+        },
+        {
+          "id": "planassiste",
+          "name": "PlanAssiste",
+          "logoMediaId": "convenio-planassiste",
+          "active": true
+        },
+        {
+          "id": "petrobras",
+          "name": "Petrobras",
+          "logoMediaId": "convenio-petrobras",
+          "active": true
+        },
+        {
+          "id": "prosocial",
+          "name": "ProSocial",
+          "logoMediaId": "convenio-prosocial",
+          "active": true
+        },
+        {
+          "id": "nordeste-saude",
+          "name": "Nordeste Saúde",
+          "logoMediaId": "convenio-nordeste-saude",
+          "active": true
+        }
+      ],
+      "insurerNote": "A cobertura pode variar conforme o plano e o tipo de atendimento. Confirme no agendamento.",
+      "contingency": {
+        "title": "UORT Ortopedia e Traumatologia",
+        "message": "Movimento em todas as fases da vida."
+      },
+      "playback": {
+        "defaultDurationSec": 8,
+        "defaultTransition": "fade",
+        "refreshIntervalSec": 120,
+        "timezone": "America/Bahia"
+      }
+    },
+    "units": [
+      {
+        "id": "uort-salvador",
+        "name": "UORT Salvador",
+        "slug": "salvador",
+        "building": "Centro Empresarial Thomé de Souza",
+        "street": "Av. Antônio Carlos Magalhães, 3244",
+        "complement": "Salas 616 e 617",
+        "district": "Caminho das Árvores",
+        "city": "Salvador",
+        "state": "BA",
+        "zip": "",
+        "timezone": "America/Bahia",
+        "active": true,
+        "addressConfirmed": true
+      }
+    ],
+    "screens": [
+      {
+        "id": "tv-recepcao",
+        "slug": "recepcao-horizontal",
+        "name": "Recepção · TV horizontal",
+        "unitId": "uort-salvador",
+        "location": "Recepção principal",
+        "orientation": "horizontal",
+        "resolution": {
+          "width": 1920,
+          "height": 1080
+        },
+        "playlistId": "pl-institucional",
+        "scheduleRules": [],
+        "status": "ativa",
+        "refreshIntervalSec": 120,
+        "playback": {
+          "showQr": true,
+          "showProgress": false,
+          "safeAreaPct": 4,
+          "dailyReloadHour": 4,
+          "fit": "contain"
+        },
+        "notes": ""
+      },
+      {
+        "id": "tv-corredor",
+        "slug": "corredor-vertical",
+        "name": "Corredor · TV vertical",
+        "unitId": "uort-salvador",
+        "location": "Corredor dos consultórios",
+        "orientation": "vertical",
+        "resolution": {
+          "width": 1080,
+          "height": 1920
+        },
+        "playlistId": "pl-corredor",
+        "scheduleRules": [],
+        "status": "ativa",
+        "refreshIntervalSec": 120,
+        "playback": {
+          "showQr": false,
+          "showProgress": false,
+          "safeAreaPct": 4,
+          "dailyReloadHour": 4,
+          "fit": "contain"
+        },
+        "notes": "QR Code desativado: distância de leitura inadequada no corredor."
+      },
+      {
+        "id": "tv-espera",
+        "slug": "espera-horizontal",
+        "name": "Sala de espera · TV horizontal",
+        "unitId": "uort-salvador",
+        "location": "Sala de espera",
+        "orientation": "horizontal",
+        "resolution": {
+          "width": 1920,
+          "height": 1080
+        },
+        "playlistId": "pl-institucional",
+        "scheduleRules": [],
+        "status": "ativa",
+        "refreshIntervalSec": 120,
+        "playback": {
+          "showQr": true,
+          "showProgress": false,
+          "safeAreaPct": 4,
+          "dailyReloadHour": 4,
+          "fit": "contain"
+        },
+        "notes": ""
+      }
+    ],
+    "playlists": [
+      {
+        "id": "pl-institucional",
+        "name": "Programação institucional",
+        "description": "Sequência completa: abertura, pronto atendimento, especialidades, orientações, convênios e contato.",
+        "items": [
+          {
+            "uid": "abertura-institucional-1",
+            "pieceId": "abertura-institucional",
+            "hidden": false,
+            "priority": "normal"
+          },
+          {
+            "uid": "pronto-atendimento-chamada-2",
+            "pieceId": "pronto-atendimento-chamada",
+            "hidden": false,
+            "priority": "normal"
+          },
+          {
+            "uid": "especialidade-coluna-3",
+            "pieceId": "especialidade-coluna",
+            "hidden": false,
+            "priority": "normal"
+          },
+          {
+            "uid": "orientacao-postura-trabalho-4",
+            "pieceId": "orientacao-postura-trabalho",
+            "hidden": false,
+            "priority": "normal"
+          },
+          {
+            "uid": "especialidade-joelho-5",
+            "pieceId": "especialidade-joelho",
+            "hidden": false,
+            "priority": "normal"
+          },
+          {
+            "uid": "fisioterapia-6",
+            "pieceId": "fisioterapia",
+            "hidden": false,
+            "priority": "normal"
+          },
+          {
+            "uid": "estrutura-uort-7",
+            "pieceId": "estrutura-uort",
+            "hidden": false,
+            "priority": "normal"
+          },
+          {
+            "uid": "pronto-atendimento-horarios-8",
+            "pieceId": "pronto-atendimento-horarios",
+            "hidden": false,
+            "priority": "normal"
+          },
+          {
+            "uid": "especialidade-ombro-9",
+            "pieceId": "especialidade-ombro",
+            "hidden": false,
+            "priority": "normal"
+          },
+          {
+            "uid": "tratamentos-recursos-10",
+            "pieceId": "tratamentos-recursos",
+            "hidden": false,
+            "priority": "normal"
+          },
+          {
+            "uid": "convenios-11",
+            "pieceId": "convenios",
+            "hidden": false,
+            "priority": "normal"
+          },
+          {
+            "uid": "especialidade-quadril-12",
+            "pieceId": "especialidade-quadril",
+            "hidden": false,
+            "priority": "normal"
+          },
+          {
+            "uid": "orientacao-prevencao-lesoes-13",
+            "pieceId": "orientacao-prevencao-lesoes",
+            "hidden": false,
+            "priority": "normal"
+          },
+          {
+            "uid": "agendamento-14",
+            "pieceId": "agendamento",
+            "hidden": false,
+            "priority": "normal"
+          },
+          {
+            "uid": "encerramento-institucional-15",
+            "pieceId": "encerramento-institucional",
+            "hidden": false,
+            "priority": "normal"
+          }
+        ],
+        "updatedAt": "2026-11-10T12:00:00.000Z"
+      },
+      {
+        "id": "pl-corredor",
+        "name": "Corredor (circulação rápida)",
+        "description": "Sequência mais curta para áreas de passagem, sem a peça de convênios.",
+        "items": [
+          {
+            "uid": "abertura-institucional-1",
+            "pieceId": "abertura-institucional",
+            "hidden": false,
+            "priority": "normal"
+          },
+          {
+            "uid": "pronto-atendimento-chamada-2",
+            "pieceId": "pronto-atendimento-chamada",
+            "hidden": false,
+            "priority": "normal"
+          },
+          {
+            "uid": "especialidade-coluna-3",
+            "pieceId": "especialidade-coluna",
+            "hidden": false,
+            "priority": "normal"
+          },
+          {
+            "uid": "movimento-fases-4",
+            "pieceId": "movimento-fases",
+            "hidden": false,
+            "priority": "normal"
+          },
+          {
+            "uid": "especialidade-ombro-5",
+            "pieceId": "especialidade-ombro",
+            "hidden": false,
+            "priority": "normal"
+          },
+          {
+            "uid": "pronto-atendimento-horarios-6",
+            "pieceId": "pronto-atendimento-horarios",
+            "hidden": false,
+            "priority": "normal"
+          },
+          {
+            "uid": "especialidade-quadril-7",
+            "pieceId": "especialidade-quadril",
+            "hidden": false,
+            "priority": "normal"
+          },
+          {
+            "uid": "fisioterapia-8",
+            "pieceId": "fisioterapia",
+            "hidden": false,
+            "priority": "normal"
+          },
+          {
+            "uid": "especialidade-joelho-9",
+            "pieceId": "especialidade-joelho",
+            "hidden": false,
+            "priority": "normal"
+          },
+          {
+            "uid": "orientacao-prevencao-lesoes-10",
+            "pieceId": "orientacao-prevencao-lesoes",
+            "hidden": false,
+            "priority": "normal"
+          },
+          {
+            "uid": "agendamento-11",
+            "pieceId": "agendamento",
+            "hidden": false,
+            "priority": "normal"
+          },
+          {
+            "uid": "encerramento-institucional-12",
+            "pieceId": "encerramento-institucional",
+            "hidden": false,
+            "priority": "normal"
+          }
+        ],
+        "updatedAt": "2026-11-10T12:00:00.000Z"
+      }
+    ],
+    "pieces": [
+      {
+        "variant": "abertura",
+        "theme": "petroleo",
+        "durationSec": 6,
+        "transition": "dissolve",
+        "orientations": [
+          "horizontal",
+          "vertical"
+        ],
+        "archived": false,
+        "createdAt": "2026-11-10T12:00:00.000Z",
+        "updatedAt": "2026-11-10T12:00:00.000Z",
+        "id": "abertura-institucional",
+        "name": "01 · Abertura institucional",
+        "category": "abertura",
+        "template": "abertura",
+        "content": {
+          "eyebrow": "Ortopedia e Traumatologia · Salvador",
+          "title": "Movimento em todas as fases da vida.",
+          "highlight": "",
+          "subtitle": "",
+          "body": "",
+          "items": [],
+          "footer": "",
+          "disclaimer": "",
+          "useInstitutionalContact": true,
+          "showContact": false,
+          "showHours": false,
+          "showLogo": true,
+          "showMedicalInfo": false,
+          "qr": {
+            "enabled": false,
+            "target": "whatsapp",
+            "label": ""
+          },
+          "dateLabel": ""
+        },
+        "media": {
+          "primary": {
+            "mediaId": "fachada-pronto-atendimento",
+            "focal": {
+              "x": 62,
+              "y": 38
+            },
+            "zoom": 1
+          },
+          "secondary": {
+            "focal": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 1
+          },
+          "gallery": [],
+          "useVideoDuration": false
+        },
+        "approval": {
+          "status": "em-revisao",
+          "requiresApproval": false,
+          "createdBy": "Conteúdo inicial da UORT TV",
+          "reviewedBy": "",
+          "approvedAt": "",
+          "imageAuthorization": "confirmada",
+          "mediaOrigin": "Fotos reais da sessão oficial da clínica (material das landing pages).",
+          "notes": "Peça informativa da programação inicial, montada com dados institucionais confirmados."
+        }
+      },
+      {
+        "variant": "chamada",
+        "theme": "claro",
+        "durationSec": 8,
+        "transition": "mask",
+        "orientations": [
+          "horizontal",
+          "vertical"
+        ],
+        "archived": false,
+        "createdAt": "2026-11-10T12:00:00.000Z",
+        "updatedAt": "2026-11-10T12:00:00.000Z",
+        "id": "pronto-atendimento-chamada",
+        "name": "02 · Pronto Atendimento Ortopédico",
+        "category": "pronto-atendimento",
+        "template": "pronto-atendimento",
+        "content": {
+          "eyebrow": "Pronto Atendimento Ortopédico",
+          "title": "Torção, queda ou dor repentina?",
+          "highlight": "dor repentina?",
+          "subtitle": "A UORT conta com Pronto Atendimento Ortopédico em Salvador.",
+          "body": "Não é preciso agendar durante o horário de funcionamento.",
+          "items": [],
+          "footer": "",
+          "disclaimer": "",
+          "useInstitutionalContact": true,
+          "showContact": true,
+          "showHours": true,
+          "showLogo": false,
+          "showMedicalInfo": false,
+          "qr": {
+            "enabled": false,
+            "target": "whatsapp",
+            "label": ""
+          },
+          "dateLabel": ""
+        },
+        "media": {
+          "primary": {
+            "mediaId": "pa-sala-atendimento",
+            "focal": {
+              "x": 55,
+              "y": 55
+            },
+            "zoom": 1,
+            "vertical": {
+              "mediaId": "pa-box-observacao",
+              "focal": {
+                "x": 50,
+                "y": 45
+              }
+            }
+          },
+          "secondary": {
+            "focal": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 1
+          },
+          "gallery": [],
+          "useVideoDuration": false
+        },
+        "approval": {
+          "status": "em-revisao",
+          "requiresApproval": false,
+          "createdBy": "Conteúdo inicial da UORT TV",
+          "reviewedBy": "",
+          "approvedAt": "",
+          "imageAuthorization": "confirmada",
+          "mediaOrigin": "Fotos reais da sessão oficial da clínica (material das landing pages).",
+          "notes": "Peça informativa da programação inicial, montada com dados institucionais confirmados."
+        }
+      },
+      {
+        "variant": "painel",
+        "theme": "claro",
+        "durationSec": 8,
+        "transition": "slide",
+        "orientations": [
+          "horizontal",
+          "vertical"
+        ],
+        "archived": false,
+        "createdAt": "2026-11-10T12:00:00.000Z",
+        "updatedAt": "2026-11-10T12:00:00.000Z",
+        "id": "especialidade-coluna",
+        "name": "03 · Especialidade Coluna",
+        "category": "especialidade",
+        "template": "especialidade",
+        "content": {
+          "eyebrow": "Especialidade",
+          "title": "Dor na coluna atrapalhando sua rotina?",
+          "highlight": "Coluna",
+          "subtitle": "",
+          "body": "Avaliação especializada para entender a causa e indicar o tratamento adequado.",
+          "items": [
+            {
+              "title": "Hérnia de disco",
+              "text": ""
+            },
+            {
+              "title": "Lombalgia",
+              "text": ""
+            },
+            {
+              "title": "Dor ciática",
+              "text": ""
+            }
+          ],
+          "footer": "",
+          "disclaimer": "",
+          "useInstitutionalContact": true,
+          "showContact": true,
+          "showHours": false,
+          "showLogo": false,
+          "showMedicalInfo": false,
+          "qr": {
+            "enabled": false,
+            "target": "whatsapp",
+            "label": ""
+          },
+          "dateLabel": ""
+        },
+        "media": {
+          "primary": {
+            "mediaId": "coluna-avaliacao",
+            "focal": {
+              "x": 68,
+              "y": 42
+            },
+            "zoom": 1,
+            "vertical": {
+              "focal": {
+                "x": 70,
+                "y": 40
+              }
+            }
+          },
+          "secondary": {
+            "focal": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 1
+          },
+          "gallery": [],
+          "useVideoDuration": false
+        },
+        "approval": {
+          "status": "em-revisao",
+          "requiresApproval": true,
+          "createdBy": "Conteúdo inicial da UORT TV",
+          "reviewedBy": "",
+          "approvedAt": "",
+          "imageAuthorization": "nao-se-aplica",
+          "mediaOrigin": "Imagem ilustrativa gerada por IA, aprovada como referência nas landing pages. Não representa paciente real.",
+          "notes": "Texto de saúde proposto para a programação inicial. Precisa de revisão da equipe médica da UORT antes de nova publicação."
+        }
+      },
+      {
+        "variant": "lista",
+        "theme": "petroleo",
+        "durationSec": 8,
+        "transition": "rise",
+        "orientations": [
+          "horizontal",
+          "vertical"
+        ],
+        "archived": false,
+        "createdAt": "2026-11-10T12:00:00.000Z",
+        "updatedAt": "2026-11-10T12:00:00.000Z",
+        "id": "orientacao-postura-trabalho",
+        "name": "04 · Orientação: movimento e postura no trabalho",
+        "category": "orientacao",
+        "template": "orientacao",
+        "content": {
+          "eyebrow": "Orientação de saúde",
+          "title": "Sua coluna também trabalha o dia todo.",
+          "highlight": "",
+          "subtitle": "",
+          "body": "",
+          "items": [
+            {
+              "title": "Faça pausas",
+              "text": "Levante e caminhe um pouco a cada hora."
+            },
+            {
+              "title": "Ajuste a tela",
+              "text": "Deixe o monitor na altura dos olhos."
+            },
+            {
+              "title": "Apoie os pés",
+              "text": "Mantenha os pés apoiados no chão ao sentar."
+            }
+          ],
+          "footer": "",
+          "disclaimer": "Dor persistente merece avaliação de um ortopedista.",
+          "useInstitutionalContact": true,
+          "showContact": false,
+          "showHours": false,
+          "showLogo": false,
+          "showMedicalInfo": false,
+          "qr": {
+            "enabled": false,
+            "target": "whatsapp",
+            "label": ""
+          },
+          "dateLabel": ""
+        },
+        "media": {
+          "primary": {
+            "mediaId": "coluna-rotina",
+            "focal": {
+              "x": 40,
+              "y": 45
+            },
+            "zoom": 1
+          },
+          "secondary": {
+            "focal": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 1
+          },
+          "gallery": [],
+          "useVideoDuration": false
+        },
+        "approval": {
+          "status": "em-revisao",
+          "requiresApproval": true,
+          "createdBy": "Conteúdo inicial da UORT TV",
+          "reviewedBy": "",
+          "approvedAt": "",
+          "imageAuthorization": "nao-se-aplica",
+          "mediaOrigin": "Imagem ilustrativa gerada por IA, aprovada como referência nas landing pages. Não representa paciente real.",
+          "notes": "Texto de saúde proposto para a programação inicial. Precisa de revisão da equipe médica da UORT antes de nova publicação."
+        }
+      },
+      {
+        "variant": "tipografico",
+        "theme": "petroleo",
+        "durationSec": 8,
+        "transition": "arc",
+        "orientations": [
+          "horizontal",
+          "vertical"
+        ],
+        "archived": false,
+        "createdAt": "2026-11-10T12:00:00.000Z",
+        "updatedAt": "2026-11-10T12:00:00.000Z",
+        "id": "especialidade-joelho",
+        "name": "05 · Especialidade Joelho",
+        "category": "especialidade",
+        "template": "especialidade",
+        "content": {
+          "eyebrow": "Especialidade",
+          "title": "Seu joelho está limitando seus movimentos?",
+          "highlight": "Joelho",
+          "subtitle": "",
+          "body": "A avaliação ortopédica ajuda a investigar o que está acontecendo.",
+          "items": [],
+          "footer": "",
+          "disclaimer": "",
+          "useInstitutionalContact": true,
+          "showContact": true,
+          "showHours": false,
+          "showLogo": false,
+          "showMedicalInfo": false,
+          "qr": {
+            "enabled": false,
+            "target": "whatsapp",
+            "label": ""
+          },
+          "dateLabel": ""
+        },
+        "approval": {
+          "status": "em-revisao",
+          "requiresApproval": true,
+          "createdBy": "Conteúdo inicial da UORT TV",
+          "reviewedBy": "",
+          "approvedAt": "",
+          "imageAuthorization": "nao-se-aplica",
+          "mediaOrigin": "",
+          "notes": "Peça tipográfica: a foto de joelho disponível está em baixa resolução para TV. Substitua quando houver original."
+        },
+        "media": {
+          "primary": {
+            "focal": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 1
+          },
+          "secondary": {
+            "focal": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 1
+          },
+          "gallery": [],
+          "useVideoDuration": false
+        }
+      },
+      {
+        "variant": "tipografico",
+        "theme": "marca",
+        "durationSec": 8,
+        "transition": "zoom",
+        "orientations": [
+          "horizontal",
+          "vertical"
+        ],
+        "archived": false,
+        "createdAt": "2026-11-10T12:00:00.000Z",
+        "updatedAt": "2026-11-10T12:00:00.000Z",
+        "id": "fisioterapia",
+        "name": "06 · Fisioterapia",
+        "category": "institucional",
+        "template": "mensagem",
+        "content": {
+          "eyebrow": "Fisioterapia na UORT",
+          "title": "Recuperar movimentos também faz parte do cuidado.",
+          "highlight": "faz parte do cuidado.",
+          "subtitle": "",
+          "body": "Reabilitação no mesmo endereço das consultas com os ortopedistas.",
+          "items": [],
+          "footer": "",
+          "disclaimer": "",
+          "useInstitutionalContact": true,
+          "showContact": false,
+          "showHours": false,
+          "showLogo": false,
+          "showMedicalInfo": false,
+          "qr": {
+            "enabled": false,
+            "target": "whatsapp",
+            "label": ""
+          },
+          "dateLabel": ""
+        },
+        "approval": {
+          "status": "em-revisao",
+          "requiresApproval": true,
+          "createdBy": "Conteúdo inicial da UORT TV",
+          "reviewedBy": "",
+          "approvedAt": "",
+          "imageAuthorization": "nao-se-aplica",
+          "mediaOrigin": "",
+          "notes": "Sem foto: aguardando imagem real ou autorizada de atendimento fisioterapêutico."
+        },
+        "media": {
+          "primary": {
+            "focal": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 1
+          },
+          "secondary": {
+            "focal": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 1
+          },
+          "gallery": [],
+          "useVideoDuration": false
+        }
+      },
+      {
+        "variant": "galeria",
+        "theme": "escuro",
+        "durationSec": 7,
+        "transition": "dissolve",
+        "orientations": [
+          "horizontal",
+          "vertical"
+        ],
+        "archived": false,
+        "createdAt": "2026-11-10T12:00:00.000Z",
+        "updatedAt": "2026-11-10T12:00:00.000Z",
+        "id": "estrutura-uort",
+        "name": "07 · Estrutura da UORT",
+        "category": "institucional",
+        "template": "institucional",
+        "content": {
+          "eyebrow": "Estrutura",
+          "title": "Um espaço preparado para cuidar do seu movimento.",
+          "highlight": "",
+          "subtitle": "",
+          "body": "",
+          "items": [
+            {
+              "title": "Recepção",
+              "text": ""
+            },
+            {
+              "title": "Consultório",
+              "text": ""
+            },
+            {
+              "title": "Sala de raio X",
+              "text": ""
+            }
+          ],
+          "footer": "",
+          "disclaimer": "",
+          "useInstitutionalContact": true,
+          "showContact": false,
+          "showHours": false,
+          "showLogo": false,
+          "showMedicalInfo": false,
+          "qr": {
+            "enabled": false,
+            "target": "whatsapp",
+            "label": ""
+          },
+          "dateLabel": ""
+        },
+        "media": {
+          "primary": {
+            "focal": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 1
+          },
+          "secondary": {
+            "focal": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 1
+          },
+          "gallery": [
+            {
+              "mediaId": "recepcao-uort",
+              "focal": {
+                "x": 50,
+                "y": 35
+              },
+              "zoom": 1
+            },
+            {
+              "mediaId": "consultorio-uort",
+              "focal": {
+                "x": 60,
+                "y": 50
+              },
+              "zoom": 1
+            },
+            {
+              "mediaId": "raio-x-uort",
+              "focal": {
+                "x": 40,
+                "y": 50
+              },
+              "zoom": 1
+            }
+          ],
+          "useVideoDuration": false
+        },
+        "approval": {
+          "status": "em-revisao",
+          "requiresApproval": false,
+          "createdBy": "Conteúdo inicial da UORT TV",
+          "reviewedBy": "",
+          "approvedAt": "",
+          "imageAuthorization": "confirmada",
+          "mediaOrigin": "Fotos reais da sessão oficial da clínica (material das landing pages).",
+          "notes": "Peça informativa da programação inicial, montada com dados institucionais confirmados."
+        }
+      },
+      {
+        "variant": "horarios",
+        "theme": "petroleo",
+        "durationSec": 8,
+        "transition": "fade",
+        "orientations": [
+          "horizontal",
+          "vertical"
+        ],
+        "archived": false,
+        "createdAt": "2026-11-10T12:00:00.000Z",
+        "updatedAt": "2026-11-10T12:00:00.000Z",
+        "id": "pronto-atendimento-horarios",
+        "name": "08 · Pronto Atendimento: horários",
+        "category": "pronto-atendimento",
+        "template": "pronto-atendimento",
+        "content": {
+          "eyebrow": "Horários",
+          "title": "Pronto Atendimento Ortopédico",
+          "highlight": "",
+          "subtitle": "Atendimento sem agendamento prévio durante o horário de funcionamento.",
+          "body": "",
+          "items": [],
+          "footer": "",
+          "disclaimer": "",
+          "useInstitutionalContact": true,
+          "showContact": true,
+          "showHours": true,
+          "showLogo": false,
+          "showMedicalInfo": false,
+          "qr": {
+            "enabled": false,
+            "target": "whatsapp",
+            "label": ""
+          },
+          "dateLabel": ""
+        },
+        "media": {
+          "primary": {
+            "mediaId": "pa-consultorio",
+            "focal": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 1,
+            "vertical": {
+              "mediaId": "fachada-pronto-atendimento",
+              "focal": {
+                "x": 55,
+                "y": 40
+              }
+            }
+          },
+          "secondary": {
+            "focal": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 1
+          },
+          "gallery": [],
+          "useVideoDuration": false
+        },
+        "approval": {
+          "status": "em-revisao",
+          "requiresApproval": false,
+          "createdBy": "Conteúdo inicial da UORT TV",
+          "reviewedBy": "",
+          "approvedAt": "",
+          "imageAuthorization": "confirmada",
+          "mediaOrigin": "Fotos reais da sessão oficial da clínica (material das landing pages).",
+          "notes": "Peça informativa da programação inicial, montada com dados institucionais confirmados."
+        }
+      },
+      {
+        "variant": "imersivo",
+        "theme": "escuro",
+        "durationSec": 8,
+        "transition": "zoom",
+        "orientations": [
+          "horizontal",
+          "vertical"
+        ],
+        "archived": false,
+        "createdAt": "2026-11-10T12:00:00.000Z",
+        "updatedAt": "2026-11-10T12:00:00.000Z",
+        "id": "especialidade-ombro",
+        "name": "09 · Especialidade Ombro",
+        "category": "especialidade",
+        "template": "especialidade",
+        "content": {
+          "eyebrow": "Especialidade",
+          "title": "Dor no ombro ao levantar o braço?",
+          "highlight": "Ombro",
+          "subtitle": "",
+          "body": "Avaliação especializada para identificar a origem da dor e orientar o tratamento.",
+          "items": [],
+          "footer": "",
+          "disclaimer": "",
+          "useInstitutionalContact": true,
+          "showContact": true,
+          "showHours": false,
+          "showLogo": false,
+          "showMedicalInfo": false,
+          "qr": {
+            "enabled": false,
+            "target": "whatsapp",
+            "label": ""
+          },
+          "dateLabel": ""
+        },
+        "media": {
+          "primary": {
+            "mediaId": "ombro-avaliacao",
+            "focal": {
+              "x": 62,
+              "y": 40
+            },
+            "zoom": 1,
+            "vertical": {
+              "focal": {
+                "x": 58,
+                "y": 35
+              }
+            }
+          },
+          "secondary": {
+            "focal": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 1
+          },
+          "gallery": [],
+          "useVideoDuration": false
+        },
+        "approval": {
+          "status": "em-revisao",
+          "requiresApproval": true,
+          "createdBy": "Conteúdo inicial da UORT TV",
+          "reviewedBy": "",
+          "approvedAt": "",
+          "imageAuthorization": "nao-se-aplica",
+          "mediaOrigin": "Imagem ilustrativa gerada por IA, aprovada como referência nas landing pages. Não representa paciente real.",
+          "notes": "Texto de saúde proposto para a programação inicial. Precisa de revisão da equipe médica da UORT antes de nova publicação."
+        }
+      },
+      {
+        "variant": "grade",
+        "theme": "claro",
+        "durationSec": 8,
+        "transition": "rise",
+        "orientations": [
+          "horizontal",
+          "vertical"
+        ],
+        "archived": false,
+        "createdAt": "2026-11-10T12:00:00.000Z",
+        "updatedAt": "2026-11-10T12:00:00.000Z",
+        "id": "tratamentos-recursos",
+        "name": "10 · Tratamentos e recursos terapêuticos",
+        "category": "tratamento",
+        "template": "tratamentos",
+        "content": {
+          "eyebrow": "Tratamentos na UORT",
+          "title": "Recursos terapêuticos para o seu tratamento",
+          "highlight": "",
+          "subtitle": "",
+          "body": "",
+          "items": [
+            {
+              "title": "SIS",
+              "text": "Sistema Super Indutivo."
+            },
+            {
+              "title": "Ondas de choque",
+              "text": "Terapia aplicada na região indicada pelo ortopedista."
+            },
+            {
+              "title": "Ácido hialurônico",
+              "text": "Infiltração realizada pelo ortopedista, quando indicada."
+            },
+            {
+              "title": "Fisioterapia",
+              "text": "Reabilitação e recuperação de movimentos."
+            }
+          ],
+          "footer": "",
+          "disclaimer": "A indicação de cada tratamento depende de avaliação profissional.",
+          "useInstitutionalContact": true,
+          "showContact": false,
+          "showHours": false,
+          "showLogo": false,
+          "showMedicalInfo": false,
+          "qr": {
+            "enabled": false,
+            "target": "whatsapp",
+            "label": ""
+          },
+          "dateLabel": ""
+        },
+        "approval": {
+          "status": "em-revisao",
+          "requiresApproval": true,
+          "createdBy": "Conteúdo inicial da UORT TV",
+          "reviewedBy": "",
+          "approvedAt": "",
+          "imageAuthorization": "nao-se-aplica",
+          "mediaOrigin": "",
+          "notes": "Texto de saúde proposto para a programação inicial. Precisa de revisão da equipe médica da UORT antes de nova publicação."
+        },
+        "media": {
+          "primary": {
+            "focal": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 1
+          },
+          "secondary": {
+            "focal": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 1
+          },
+          "gallery": [],
+          "useVideoDuration": false
+        }
+      },
+      {
+        "variant": "grade",
+        "theme": "claro",
+        "durationSec": 9,
+        "transition": "fade",
+        "orientations": [
+          "horizontal",
+          "vertical"
+        ],
+        "archived": false,
+        "createdAt": "2026-11-10T12:00:00.000Z",
+        "updatedAt": "2026-11-10T12:00:00.000Z",
+        "id": "convenios",
+        "name": "11 · Convênios",
+        "category": "convenios",
+        "template": "convenios",
+        "content": {
+          "eyebrow": "Convênios",
+          "title": "Conheça os convênios atendidos pela UORT",
+          "highlight": "",
+          "subtitle": "",
+          "body": "",
+          "items": [],
+          "footer": "",
+          "disclaimer": "",
+          "useInstitutionalContact": true,
+          "showContact": false,
+          "showHours": false,
+          "showLogo": false,
+          "showMedicalInfo": false,
+          "qr": {
+            "enabled": false,
+            "target": "whatsapp",
+            "label": ""
+          },
+          "dateLabel": "",
+          "perPage": 8
+        },
+        "approval": {
+          "status": "em-revisao",
+          "requiresApproval": false,
+          "createdBy": "Conteúdo inicial da UORT TV",
+          "reviewedBy": "",
+          "approvedAt": "",
+          "imageAuthorization": "nao-se-aplica",
+          "mediaOrigin": "Logos oficiais dos convênios.",
+          "notes": "Peça informativa da programação inicial, montada com dados institucionais confirmados."
+        },
+        "media": {
+          "primary": {
+            "focal": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 1
+          },
+          "secondary": {
+            "focal": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 1
+          },
+          "gallery": [],
+          "useVideoDuration": false
+        }
+      },
+      {
+        "variant": "recorte",
+        "theme": "claro",
+        "durationSec": 8,
+        "transition": "arc",
+        "orientations": [
+          "horizontal",
+          "vertical"
+        ],
+        "archived": false,
+        "createdAt": "2026-11-10T12:00:00.000Z",
+        "updatedAt": "2026-11-10T12:00:00.000Z",
+        "id": "especialidade-quadril",
+        "name": "12 · Especialidade Quadril",
+        "category": "especialidade",
+        "template": "especialidade",
+        "content": {
+          "eyebrow": "Especialidade",
+          "title": "Dor no quadril ao caminhar ou levantar?",
+          "highlight": "Quadril",
+          "subtitle": "",
+          "body": "O ortopedista avalia a mobilidade e investiga a causa do desconforto.",
+          "items": [],
+          "footer": "",
+          "disclaimer": "",
+          "useInstitutionalContact": true,
+          "showContact": true,
+          "showHours": false,
+          "showLogo": false,
+          "showMedicalInfo": false,
+          "qr": {
+            "enabled": false,
+            "target": "whatsapp",
+            "label": ""
+          },
+          "dateLabel": ""
+        },
+        "media": {
+          "primary": {
+            "mediaId": "quadril-avaliacao",
+            "focal": {
+              "x": 55,
+              "y": 45
+            },
+            "zoom": 1
+          },
+          "secondary": {
+            "focal": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 1
+          },
+          "gallery": [],
+          "useVideoDuration": false
+        },
+        "approval": {
+          "status": "em-revisao",
+          "requiresApproval": true,
+          "createdBy": "Conteúdo inicial da UORT TV",
+          "reviewedBy": "",
+          "approvedAt": "",
+          "imageAuthorization": "nao-se-aplica",
+          "mediaOrigin": "Imagem ilustrativa gerada por IA, aprovada como referência nas landing pages. Não representa paciente real.",
+          "notes": "Texto de saúde proposto para a programação inicial. Precisa de revisão da equipe médica da UORT antes de nova publicação."
+        }
+      },
+      {
+        "variant": "cartoes",
+        "theme": "claro",
+        "durationSec": 8,
+        "transition": "slide",
+        "orientations": [
+          "horizontal",
+          "vertical"
+        ],
+        "archived": false,
+        "createdAt": "2026-11-10T12:00:00.000Z",
+        "updatedAt": "2026-11-10T12:00:00.000Z",
+        "id": "orientacao-prevencao-lesoes",
+        "name": "13 · Orientação: prevenção de lesões",
+        "category": "orientacao",
+        "template": "orientacao",
+        "content": {
+          "eyebrow": "Prevenção",
+          "title": "Esporte com mais segurança",
+          "highlight": "",
+          "subtitle": "",
+          "body": "",
+          "items": [
+            {
+              "title": "Aqueça antes",
+              "text": "Prepare músculos e articulações antes da atividade."
+            },
+            {
+              "title": "Evolua aos poucos",
+              "text": "Aumente a intensidade de forma gradual."
+            },
+            {
+              "title": "Respeite o descanso",
+              "text": "A recuperação também faz parte do treino."
+            }
+          ],
+          "footer": "",
+          "disclaimer": "Sentiu dor durante a atividade? Procure avaliação ortopédica.",
+          "useInstitutionalContact": true,
+          "showContact": false,
+          "showHours": false,
+          "showLogo": false,
+          "showMedicalInfo": false,
+          "qr": {
+            "enabled": false,
+            "target": "whatsapp",
+            "label": ""
+          },
+          "dateLabel": ""
+        },
+        "approval": {
+          "status": "em-revisao",
+          "requiresApproval": true,
+          "createdBy": "Conteúdo inicial da UORT TV",
+          "reviewedBy": "",
+          "approvedAt": "",
+          "imageAuthorization": "nao-se-aplica",
+          "mediaOrigin": "",
+          "notes": "Texto de saúde proposto para a programação inicial. Precisa de revisão da equipe médica da UORT antes de nova publicação."
+        },
+        "media": {
+          "primary": {
+            "focal": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 1
+          },
+          "secondary": {
+            "focal": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 1
+          },
+          "gallery": [],
+          "useVideoDuration": false
+        }
+      },
+      {
+        "variant": "padrao",
+        "theme": "petroleo",
+        "durationSec": 8,
+        "transition": "fade",
+        "orientations": [
+          "horizontal",
+          "vertical"
+        ],
+        "archived": false,
+        "createdAt": "2026-11-10T12:00:00.000Z",
+        "updatedAt": "2026-11-10T12:00:00.000Z",
+        "id": "agendamento",
+        "name": "14 · Chamada para agendamento",
+        "category": "agendamento",
+        "template": "agendamento",
+        "content": {
+          "eyebrow": "Agendamento",
+          "title": "Agende sua consulta",
+          "highlight": "",
+          "subtitle": "Fale com a UORT pelo telefone ou pelo WhatsApp.",
+          "body": "",
+          "items": [],
+          "footer": "",
+          "disclaimer": "",
+          "useInstitutionalContact": true,
+          "showContact": true,
+          "showHours": false,
+          "showLogo": false,
+          "showMedicalInfo": false,
+          "qr": {
+            "enabled": true,
+            "target": "whatsapp",
+            "label": "Aponte a câmera do celular para falar pelo WhatsApp"
+          },
+          "dateLabel": ""
+        },
+        "approval": {
+          "status": "em-revisao",
+          "requiresApproval": false,
+          "createdBy": "Conteúdo inicial da UORT TV",
+          "reviewedBy": "",
+          "approvedAt": "",
+          "imageAuthorization": "nao-se-aplica",
+          "mediaOrigin": "",
+          "notes": "Peça informativa da programação inicial, montada com dados institucionais confirmados."
+        },
+        "media": {
+          "primary": {
+            "focal": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 1
+          },
+          "secondary": {
+            "focal": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 1
+          },
+          "gallery": [],
+          "useVideoDuration": false
+        }
+      },
+      {
+        "variant": "encerramento",
+        "theme": "petroleo",
+        "durationSec": 6,
+        "transition": "dissolve",
+        "orientations": [
+          "horizontal",
+          "vertical"
+        ],
+        "archived": false,
+        "createdAt": "2026-11-10T12:00:00.000Z",
+        "updatedAt": "2026-11-10T12:00:00.000Z",
+        "id": "encerramento-institucional",
+        "name": "15 · Encerramento institucional",
+        "category": "encerramento",
+        "template": "abertura",
+        "content": {
+          "eyebrow": "UORT Ortopedia e Traumatologia",
+          "title": "Movimento em todas as fases da vida.",
+          "highlight": "",
+          "subtitle": "",
+          "body": "",
+          "items": [],
+          "footer": "",
+          "disclaimer": "",
+          "useInstitutionalContact": true,
+          "showContact": true,
+          "showHours": false,
+          "showLogo": true,
+          "showMedicalInfo": false,
+          "qr": {
+            "enabled": false,
+            "target": "whatsapp",
+            "label": ""
+          },
+          "dateLabel": ""
+        },
+        "approval": {
+          "status": "em-revisao",
+          "requiresApproval": false,
+          "createdBy": "Conteúdo inicial da UORT TV",
+          "reviewedBy": "",
+          "approvedAt": "",
+          "imageAuthorization": "nao-se-aplica",
+          "mediaOrigin": "",
+          "notes": "Peça informativa da programação inicial, montada com dados institucionais confirmados."
+        },
+        "media": {
+          "primary": {
+            "focal": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 1
+          },
+          "secondary": {
+            "focal": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 1
+          },
+          "gallery": [],
+          "useVideoDuration": false
+        }
+      },
+      {
+        "variant": "fases",
+        "theme": "petroleo",
+        "durationSec": 9,
+        "transition": "dissolve",
+        "orientations": [
+          "horizontal",
+          "vertical"
+        ],
+        "archived": false,
+        "createdAt": "2026-11-10T12:00:00.000Z",
+        "updatedAt": "2026-11-10T12:00:00.000Z",
+        "id": "movimento-fases",
+        "name": "Movimento em todas as fases da vida",
+        "category": "institucional",
+        "template": "movimento",
+        "content": {
+          "eyebrow": "Movimento é o que nos move",
+          "title": "Movimento em todas as fases da vida.",
+          "highlight": "",
+          "subtitle": "",
+          "body": "",
+          "items": [
+            {
+              "title": "Brincar",
+              "text": "Infância"
+            },
+            {
+              "title": "Trabalhar",
+              "text": "Rotina"
+            },
+            {
+              "title": "Praticar esporte",
+              "text": "Atividade"
+            },
+            {
+              "title": "Caminhar com autonomia",
+              "text": "Maturidade"
+            }
+          ],
+          "footer": "",
+          "disclaimer": "",
+          "useInstitutionalContact": true,
+          "showContact": false,
+          "showHours": false,
+          "showLogo": false,
+          "showMedicalInfo": false,
+          "qr": {
+            "enabled": false,
+            "target": "whatsapp",
+            "label": ""
+          },
+          "dateLabel": ""
+        },
+        "approval": {
+          "status": "em-revisao",
+          "requiresApproval": false,
+          "createdBy": "Conteúdo inicial da UORT TV",
+          "reviewedBy": "",
+          "approvedAt": "",
+          "imageAuthorization": "nao-se-aplica",
+          "mediaOrigin": "",
+          "notes": "Versão tipográfica: aguardando fotografias autorizadas de pessoas em diferentes fases da vida."
+        },
+        "media": {
+          "primary": {
+            "focal": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 1
+          },
+          "secondary": {
+            "focal": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 1
+          },
+          "gallery": [],
+          "useVideoDuration": false
+        }
+      },
+      {
+        "variant": "faixa",
+        "theme": "escuro",
+        "durationSec": 8,
+        "transition": "mask",
+        "orientations": [
+          "horizontal",
+          "vertical"
+        ],
+        "archived": false,
+        "createdAt": "2026-11-10T12:00:00.000Z",
+        "updatedAt": "2026-11-10T12:00:00.000Z",
+        "id": "campanha-novembro-azul",
+        "name": "Campanha · Novembro Azul",
+        "category": "campanha",
+        "template": "campanha",
+        "accentColor": "#3B82C4",
+        "content": {
+          "eyebrow": "Novembro Azul",
+          "title": "Cuidar da saúde também é movimento.",
+          "highlight": "",
+          "subtitle": "",
+          "body": "Neste mês, lembre-se de manter seus exames de rotina em dia.",
+          "items": [],
+          "footer": "",
+          "disclaimer": "",
+          "useInstitutionalContact": true,
+          "showContact": false,
+          "showHours": false,
+          "showLogo": false,
+          "showMedicalInfo": false,
+          "qr": {
+            "enabled": false,
+            "target": "whatsapp",
+            "label": ""
+          },
+          "dateLabel": "Novembro"
+        },
+        "approval": {
+          "status": "em-revisao",
+          "requiresApproval": false,
+          "createdBy": "Conteúdo inicial da UORT TV",
+          "reviewedBy": "",
+          "approvedAt": "",
+          "imageAuthorization": "nao-se-aplica",
+          "mediaOrigin": "",
+          "notes": "Campanha demonstrativa de apoio institucional. Confirme com a UORT antes de manter na programação."
+        },
+        "media": {
+          "primary": {
+            "focal": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 1
+          },
+          "secondary": {
+            "focal": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 1
+          },
+          "gallery": [],
+          "useVideoDuration": false
+        }
+      },
+      {
+        "variant": "lista",
+        "theme": "claro",
+        "durationSec": 8,
+        "transition": "arc",
+        "orientations": [
+          "horizontal",
+          "vertical"
+        ],
+        "archived": false,
+        "createdAt": "2026-11-10T12:00:00.000Z",
+        "updatedAt": "2026-11-10T12:00:00.000Z",
+        "id": "campanha-prevencao-quedas",
+        "name": "Campanha · Prevenção de quedas",
+        "category": "campanha",
+        "template": "campanha",
+        "accentColor": "#178C9C",
+        "content": {
+          "eyebrow": "Campanha de prevenção",
+          "title": "Prevenir quedas é cuidar da independência.",
+          "highlight": "",
+          "subtitle": "",
+          "body": "",
+          "items": [
+            {
+              "title": "Ambientes iluminados",
+              "text": ""
+            },
+            {
+              "title": "Tapetes bem presos",
+              "text": ""
+            },
+            {
+              "title": "Calçados firmes",
+              "text": ""
+            }
+          ],
+          "footer": "",
+          "disclaimer": "Em caso de queda com dor ou dificuldade para se movimentar, procure avaliação.",
+          "useInstitutionalContact": true,
+          "showContact": false,
+          "showHours": false,
+          "showLogo": false,
+          "showMedicalInfo": false,
+          "qr": {
+            "enabled": false,
+            "target": "whatsapp",
+            "label": ""
+          },
+          "dateLabel": "Dezembro"
+        },
+        "approval": {
+          "status": "rascunho",
+          "requiresApproval": true,
+          "createdBy": "Conteúdo inicial da UORT TV",
+          "reviewedBy": "",
+          "approvedAt": "",
+          "imageAuthorization": "nao-se-aplica",
+          "mediaOrigin": "",
+          "notes": "Texto de saúde proposto para a programação inicial. Precisa de revisão da equipe médica da UORT antes de nova publicação."
+        },
+        "media": {
+          "primary": {
+            "focal": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 1
+          },
+          "secondary": {
+            "focal": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 1
+          },
+          "gallery": [],
+          "useVideoDuration": false
+        }
+      },
+      {
+        "variant": "padrao",
+        "theme": "claro",
+        "durationSec": 8,
+        "transition": "fade",
+        "orientations": [
+          "horizontal",
+          "vertical"
+        ],
+        "archived": false,
+        "createdAt": "2026-11-10T12:00:00.000Z",
+        "updatedAt": "2026-11-10T12:00:00.000Z",
+        "id": "personagem-maia",
+        "name": "Personagem institucional (aguardando arquivos oficiais)",
+        "category": "personagem",
+        "template": "personagem",
+        "content": {
+          "eyebrow": "UORT",
+          "title": "Olá! Este espaço está reservado para a personagem oficial da UORT.",
+          "highlight": "",
+          "subtitle": "",
+          "body": "",
+          "items": [],
+          "footer": "",
+          "disclaimer": "",
+          "useInstitutionalContact": true,
+          "showContact": false,
+          "showHours": false,
+          "showLogo": false,
+          "showMedicalInfo": false,
+          "qr": {
+            "enabled": false,
+            "target": "whatsapp",
+            "label": ""
+          },
+          "dateLabel": ""
+        },
+        "approval": {
+          "status": "rascunho",
+          "requiresApproval": false,
+          "createdBy": "Conteúdo inicial da UORT TV",
+          "reviewedBy": "",
+          "approvedAt": "",
+          "imageAuthorization": "pendente",
+          "mediaOrigin": "",
+          "notes": "Template preparado. Use somente os arquivos finais e aprovados da personagem oficial; não substituir por outra personagem."
+        },
+        "media": {
+          "primary": {
+            "focal": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 1
+          },
+          "secondary": {
+            "focal": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 1
+          },
+          "gallery": [],
+          "useVideoDuration": false
+        }
+      }
+    ],
+    "campaigns": [
+      {
+        "id": "novembro-azul-2026",
+        "name": "Novembro Azul 2026",
+        "description": "Campanha demonstrativa de apoio institucional. Confirme com a UORT antes de manter.",
+        "category": "data-comemorativa",
+        "startDate": "2026-11-01",
+        "endDate": "2026-11-30",
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "enabled": true,
+        "priority": 5,
+        "pieceIds": [
+          "campanha-novembro-azul"
+        ],
+        "unitIds": [
+          "uort-salvador"
+        ],
+        "screenIds": [],
+        "orientations": [
+          "horizontal",
+          "vertical"
+        ],
+        "mode": "intercalar",
+        "interval": 5,
+        "accentColor": "#3B82C4",
+        "updatedAt": "2026-11-10T12:00:00.000Z"
+      },
+      {
+        "id": "prevencao-quedas-2026",
+        "name": "Prevenção de quedas (programada)",
+        "description": "Campanha demonstrativa agendada para dezembro. Só entra na reprodução depois de aprovada e publicada.",
+        "category": "prevencao",
+        "startDate": "2026-12-01",
+        "endDate": "2026-12-20",
+        "dailyStart": "07:00",
+        "dailyEnd": "19:00",
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "enabled": true,
+        "priority": 6,
+        "pieceIds": [
+          "campanha-prevencao-quedas"
+        ],
+        "unitIds": [
+          "uort-salvador"
+        ],
+        "screenIds": [
+          "tv-recepcao",
+          "tv-espera"
+        ],
+        "orientations": [
+          "horizontal",
+          "vertical"
+        ],
+        "mode": "bloco",
+        "interval": 4,
+        "accentColor": "#178C9C",
+        "updatedAt": "2026-11-10T12:00:00.000Z"
+      }
+    ],
+    "media": [
+      {
+        "id": "logo-uort",
+        "name": "Logotipo UORT (colorido)",
+        "kind": "image",
+        "file": "media/logo-uort-80172c8f71.png",
+        "mime": "image/png",
+        "width": 339,
+        "height": 144,
+        "bytes": 75005,
+        "category": "marca",
+        "tags": [],
+        "orientation": "horizontal",
+        "alt": "Logotipo UORT (colorido)",
+        "origin": "Arquivo de marca enviado pela UORT/agência (339 × 144 px). Substituir por versão vetorial ou em alta resolução.",
+        "authorization": "nao-requer",
+        "authorizationNotes": "",
+        "illustrative": false,
+        "campaignIds": [],
+        "specialties": [],
+        "archived": false,
+        "createdAt": "2026-11-10T12:00:00.000Z",
+        "createdBy": "Importação inicial"
+      },
+      {
+        "id": "logo-uort-branco",
+        "name": "Logotipo UORT (branco)",
+        "kind": "image",
+        "file": "media/logo-uort-branco-5e27a83e7b.png",
+        "mime": "image/png",
+        "width": 339,
+        "height": 144,
+        "bytes": 21132,
+        "category": "marca",
+        "tags": [],
+        "orientation": "horizontal",
+        "alt": "Logotipo UORT (branco)",
+        "origin": "Arquivo de marca enviado pela UORT/agência (339 × 144 px). Substituir por versão vetorial ou em alta resolução.",
+        "authorization": "nao-requer",
+        "authorizationNotes": "",
+        "illustrative": false,
+        "campaignIds": [],
+        "specialties": [],
+        "archived": false,
+        "createdAt": "2026-11-10T12:00:00.000Z",
+        "createdBy": "Importação inicial"
+      },
+      {
+        "id": "fachada-pronto-atendimento",
+        "name": "Fachada com letreiro do Pronto Atendimento",
+        "kind": "image",
+        "file": "media/fachada-pronto-atendimento-c0f6454f37.webp",
+        "mime": "image/webp",
+        "width": 1333,
+        "height": 2000,
+        "bytes": 134744,
+        "category": "pronto-atendimento",
+        "tags": [],
+        "orientation": "vertical",
+        "alt": "Fachada com letreiro do Pronto Atendimento",
+        "origin": "Sessão de fotos da clínica (fotos reais da UORT), material das landing pages UORT",
+        "authorization": "autorizada",
+        "authorizationNotes": "Fotos da sessão oficial da clínica usadas nas landing pages. Confirmar autorização para exibição nas TVs.",
+        "illustrative": false,
+        "campaignIds": [],
+        "specialties": [],
+        "archived": false,
+        "createdAt": "2026-11-10T12:00:00.000Z",
+        "createdBy": "Importação inicial"
+      },
+      {
+        "id": "pa-box-observacao",
+        "name": "Box de observação",
+        "kind": "image",
+        "file": "media/pa-box-observacao-ee62f3b5a0.webp",
+        "mime": "image/webp",
+        "width": 1333,
+        "height": 2000,
+        "bytes": 100552,
+        "category": "pronto-atendimento",
+        "tags": [],
+        "orientation": "vertical",
+        "alt": "Box de observação",
+        "origin": "Sessão de fotos da clínica (fotos reais da UORT), material das landing pages UORT",
+        "authorization": "autorizada",
+        "authorizationNotes": "Fotos da sessão oficial da clínica usadas nas landing pages. Confirmar autorização para exibição nas TVs.",
+        "illustrative": false,
+        "campaignIds": [],
+        "specialties": [],
+        "archived": false,
+        "createdAt": "2026-11-10T12:00:00.000Z",
+        "createdBy": "Importação inicial"
+      },
+      {
+        "id": "pa-consultorio",
+        "name": "Consultório do Pronto Atendimento",
+        "kind": "image",
+        "file": "media/pa-consultorio-36230587ab.webp",
+        "mime": "image/webp",
+        "width": 2000,
+        "height": 1333,
+        "bytes": 89604,
+        "category": "pronto-atendimento",
+        "tags": [],
+        "orientation": "horizontal",
+        "alt": "Consultório do Pronto Atendimento",
+        "origin": "Sessão de fotos da clínica (fotos reais da UORT), material das landing pages UORT",
+        "authorization": "autorizada",
+        "authorizationNotes": "Fotos da sessão oficial da clínica usadas nas landing pages. Confirmar autorização para exibição nas TVs.",
+        "illustrative": false,
+        "campaignIds": [],
+        "specialties": [],
+        "archived": false,
+        "createdAt": "2026-11-10T12:00:00.000Z",
+        "createdBy": "Importação inicial"
+      },
+      {
+        "id": "pa-sala-atendimento",
+        "name": "Sala de atendimento com maca",
+        "kind": "image",
+        "file": "media/pa-sala-atendimento-7759d719be.webp",
+        "mime": "image/webp",
+        "width": 2000,
+        "height": 1333,
+        "bytes": 67334,
+        "category": "pronto-atendimento",
+        "tags": [],
+        "orientation": "horizontal",
+        "alt": "Sala de atendimento com maca",
+        "origin": "Sessão de fotos da clínica (fotos reais da UORT), material das landing pages UORT",
+        "authorization": "autorizada",
+        "authorizationNotes": "Fotos da sessão oficial da clínica usadas nas landing pages. Confirmar autorização para exibição nas TVs.",
+        "illustrative": false,
+        "campaignIds": [],
+        "specialties": [],
+        "archived": false,
+        "createdAt": "2026-11-10T12:00:00.000Z",
+        "createdBy": "Importação inicial"
+      },
+      {
+        "id": "recepcao-uort",
+        "name": "Recepção da UORT",
+        "kind": "image",
+        "file": "media/recepcao-uort-30cb8acf1d.webp",
+        "mime": "image/webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 102298,
+        "category": "estrutura",
+        "tags": [],
+        "orientation": "vertical",
+        "alt": "Recepção da UORT",
+        "origin": "Sessão de fotos da clínica (fotos reais da UORT), material das landing pages UORT",
+        "authorization": "autorizada",
+        "authorizationNotes": "Fotos da sessão oficial da clínica usadas nas landing pages. Confirmar autorização para exibição nas TVs.",
+        "illustrative": false,
+        "campaignIds": [],
+        "specialties": [],
+        "archived": false,
+        "createdAt": "2026-11-10T12:00:00.000Z",
+        "createdBy": "Importação inicial"
+      },
+      {
+        "id": "consultorio-uort",
+        "name": "Consultório",
+        "kind": "image",
+        "file": "media/consultorio-uort-a408d48164.webp",
+        "mime": "image/webp",
+        "width": 2048,
+        "height": 1365,
+        "bytes": 86836,
+        "category": "estrutura",
+        "tags": [],
+        "orientation": "horizontal",
+        "alt": "Consultório",
+        "origin": "Sessão de fotos da clínica (fotos reais da UORT), material das landing pages UORT",
+        "authorization": "autorizada",
+        "authorizationNotes": "Fotos da sessão oficial da clínica usadas nas landing pages. Confirmar autorização para exibição nas TVs.",
+        "illustrative": false,
+        "campaignIds": [],
+        "specialties": [],
+        "archived": false,
+        "createdAt": "2026-11-10T12:00:00.000Z",
+        "createdBy": "Importação inicial"
+      },
+      {
+        "id": "raio-x-uort",
+        "name": "Sala de raio X",
+        "kind": "image",
+        "file": "media/raio-x-uort-e06eac0ee0.webp",
+        "mime": "image/webp",
+        "width": 2048,
+        "height": 1365,
+        "bytes": 84646,
+        "category": "estrutura",
+        "tags": [],
+        "orientation": "horizontal",
+        "alt": "Sala de raio X",
+        "origin": "Sessão de fotos da clínica (fotos reais da UORT), material das landing pages UORT",
+        "authorization": "autorizada",
+        "authorizationNotes": "Fotos da sessão oficial da clínica usadas nas landing pages. Confirmar autorização para exibição nas TVs.",
+        "illustrative": false,
+        "campaignIds": [],
+        "specialties": [],
+        "archived": false,
+        "createdAt": "2026-11-10T12:00:00.000Z",
+        "createdBy": "Importação inicial"
+      },
+      {
+        "id": "aplicacao-medicamentos",
+        "name": "Sala de aplicação de medicamentos",
+        "kind": "image",
+        "file": "media/aplicacao-medicamentos-90c61b82cf.webp",
+        "mime": "image/webp",
+        "width": 2048,
+        "height": 1365,
+        "bytes": 102904,
+        "category": "estrutura",
+        "tags": [],
+        "orientation": "horizontal",
+        "alt": "Sala de aplicação de medicamentos",
+        "origin": "Sessão de fotos da clínica (fotos reais da UORT), material das landing pages UORT",
+        "authorization": "autorizada",
+        "authorizationNotes": "Fotos da sessão oficial da clínica usadas nas landing pages. Confirmar autorização para exibição nas TVs.",
+        "illustrative": false,
+        "campaignIds": [],
+        "specialties": [],
+        "archived": false,
+        "createdAt": "2026-11-10T12:00:00.000Z",
+        "createdBy": "Importação inicial"
+      },
+      {
+        "id": "coluna-avaliacao",
+        "name": "Coluna: avaliação da região lombar",
+        "kind": "image",
+        "file": "media/coluna-avaliacao-77f325158b.webp",
+        "mime": "image/webp",
+        "width": 1600,
+        "height": 2000,
+        "bytes": 102424,
+        "category": "especialidades",
+        "tags": [],
+        "orientation": "vertical",
+        "alt": "Coluna: avaliação da região lombar",
+        "origin": "Imagem ilustrativa gerada por IA, aprovada como referência nas landing pages de especialidade",
+        "authorization": "nao-requer",
+        "authorizationNotes": "",
+        "illustrative": true,
+        "campaignIds": [],
+        "specialties": [],
+        "archived": false,
+        "createdAt": "2026-11-10T12:00:00.000Z",
+        "createdBy": "Importação inicial"
+      },
+      {
+        "id": "coluna-rotina",
+        "name": "Coluna: dor lombar na rotina",
+        "kind": "image",
+        "file": "media/coluna-rotina-4ba4d120df.webp",
+        "mime": "image/webp",
+        "width": 1600,
+        "height": 1333,
+        "bytes": 88376,
+        "category": "especialidades",
+        "tags": [],
+        "orientation": "horizontal",
+        "alt": "Coluna: dor lombar na rotina",
+        "origin": "Imagem ilustrativa gerada por IA, aprovada como referência nas landing pages de especialidade",
+        "authorization": "nao-requer",
+        "authorizationNotes": "",
+        "illustrative": true,
+        "campaignIds": [],
+        "specialties": [],
+        "archived": false,
+        "createdAt": "2026-11-10T12:00:00.000Z",
+        "createdBy": "Importação inicial"
+      },
+      {
+        "id": "joelho-avaliacao",
+        "name": "Joelho: avaliação (baixa resolução)",
+        "kind": "image",
+        "file": "media/joelho-avaliacao-ca9ccb1886.webp",
+        "mime": "image/webp",
+        "width": 353,
+        "height": 391,
+        "bytes": 15360,
+        "category": "especialidades",
+        "tags": [],
+        "orientation": "vertical",
+        "alt": "Joelho: avaliação (baixa resolução)",
+        "origin": "Imagem ilustrativa gerada por IA, aprovada como referência nas landing pages de especialidade (arquivo em baixa resolução: substituir)",
+        "authorization": "nao-requer",
+        "authorizationNotes": "",
+        "illustrative": true,
+        "campaignIds": [],
+        "specialties": [],
+        "archived": false,
+        "createdAt": "2026-11-10T12:00:00.000Z",
+        "createdBy": "Importação inicial"
+      },
+      {
+        "id": "ombro-avaliacao",
+        "name": "Ombro: avaliação",
+        "kind": "image",
+        "file": "media/ombro-avaliacao-71c0d0c688.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 72680,
+        "category": "especialidades",
+        "tags": [],
+        "orientation": "vertical",
+        "alt": "Ombro: avaliação",
+        "origin": "Imagem ilustrativa gerada por IA, aprovada como referência nas landing pages de especialidade",
+        "authorization": "nao-requer",
+        "authorizationNotes": "",
+        "illustrative": true,
+        "campaignIds": [],
+        "specialties": [],
+        "archived": false,
+        "createdAt": "2026-11-10T12:00:00.000Z",
+        "createdBy": "Importação inicial"
+      },
+      {
+        "id": "ombro-rotina",
+        "name": "Ombro: dor ao alcançar",
+        "kind": "image",
+        "file": "media/ombro-rotina-c5535cb13e.webp",
+        "mime": "image/webp",
+        "width": 1374,
+        "height": 1145,
+        "bytes": 91982,
+        "category": "especialidades",
+        "tags": [],
+        "orientation": "horizontal",
+        "alt": "Ombro: dor ao alcançar",
+        "origin": "Imagem ilustrativa gerada por IA, aprovada como referência nas landing pages de especialidade",
+        "authorization": "nao-requer",
+        "authorizationNotes": "",
+        "illustrative": true,
+        "campaignIds": [],
+        "specialties": [],
+        "archived": false,
+        "createdAt": "2026-11-10T12:00:00.000Z",
+        "createdBy": "Importação inicial"
+      },
+      {
+        "id": "quadril-avaliacao",
+        "name": "Quadril: avaliação de mobilidade",
+        "kind": "image",
+        "file": "media/quadril-avaliacao-4632eb729f.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 74878,
+        "category": "especialidades",
+        "tags": [],
+        "orientation": "vertical",
+        "alt": "Quadril: avaliação de mobilidade",
+        "origin": "Imagem ilustrativa gerada por IA, aprovada como referência nas landing pages de especialidade",
+        "authorization": "nao-requer",
+        "authorizationNotes": "",
+        "illustrative": true,
+        "campaignIds": [],
+        "specialties": [],
+        "archived": false,
+        "createdAt": "2026-11-10T12:00:00.000Z",
+        "createdBy": "Importação inicial"
+      },
+      {
+        "id": "quadril-rotina",
+        "name": "Quadril: dor ao caminhar",
+        "kind": "image",
+        "file": "media/quadril-rotina-650f3c03ac.webp",
+        "mime": "image/webp",
+        "width": 1374,
+        "height": 1145,
+        "bytes": 62722,
+        "category": "especialidades",
+        "tags": [],
+        "orientation": "horizontal",
+        "alt": "Quadril: dor ao caminhar",
+        "origin": "Imagem ilustrativa gerada por IA, aprovada como referência nas landing pages de especialidade",
+        "authorization": "nao-requer",
+        "authorizationNotes": "",
+        "illustrative": true,
+        "campaignIds": [],
+        "specialties": [],
+        "archived": false,
+        "createdAt": "2026-11-10T12:00:00.000Z",
+        "createdBy": "Importação inicial"
+      },
+      {
+        "id": "pe-tornozelo-avaliacao",
+        "name": "Pé e tornozelo: avaliação",
+        "kind": "image",
+        "file": "media/pe-tornozelo-avaliacao-21ca39d1b9.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 57648,
+        "category": "especialidades",
+        "tags": [],
+        "orientation": "vertical",
+        "alt": "Pé e tornozelo: avaliação",
+        "origin": "Imagem ilustrativa gerada por IA, aprovada como referência nas landing pages de especialidade",
+        "authorization": "nao-requer",
+        "authorizationNotes": "",
+        "illustrative": true,
+        "campaignIds": [],
+        "specialties": [],
+        "archived": false,
+        "createdAt": "2026-11-10T12:00:00.000Z",
+        "createdBy": "Importação inicial"
+      },
+      {
+        "id": "convenio-asfeb-saude",
+        "name": "Logo ASFEB Saúde",
+        "kind": "image",
+        "file": "media/convenio-asfeb-saude-81cc4a7b8b.webp",
+        "mime": "image/webp",
+        "width": 311,
+        "height": 60,
+        "bytes": 3646,
+        "category": "convenios",
+        "tags": [],
+        "orientation": "horizontal",
+        "alt": "Logo ASFEB Saúde",
+        "origin": "Logo oficial do convênio (site uort.com.br ou enviada pela agência)",
+        "authorization": "nao-requer",
+        "authorizationNotes": "",
+        "illustrative": false,
+        "campaignIds": [],
+        "specialties": [],
+        "archived": false,
+        "createdAt": "2026-11-10T12:00:00.000Z",
+        "createdBy": "Importação inicial"
+      },
+      {
+        "id": "convenio-unimed-cnu",
+        "name": "Logo CNU – Central Nacional Unimed",
+        "kind": "image",
+        "file": "media/convenio-unimed-cnu-3fa5f35345.webp",
+        "mime": "image/webp",
+        "width": 320,
+        "height": 147,
+        "bytes": 4536,
+        "category": "convenios",
+        "tags": [],
+        "orientation": "horizontal",
+        "alt": "Logo CNU – Central Nacional Unimed",
+        "origin": "Logo oficial do convênio (site uort.com.br ou enviada pela agência)",
+        "authorization": "nao-requer",
+        "authorizationNotes": "",
+        "illustrative": false,
+        "campaignIds": [],
+        "specialties": [],
+        "archived": false,
+        "createdAt": "2026-11-10T12:00:00.000Z",
+        "createdBy": "Importação inicial"
+      },
+      {
+        "id": "convenio-sulamerica",
+        "name": "Logo SulAmérica",
+        "kind": "image",
+        "file": "media/convenio-sulamerica-c1fd1609a3.webp",
+        "mime": "image/webp",
+        "width": 262,
+        "height": 68,
+        "bytes": 4584,
+        "category": "convenios",
+        "tags": [],
+        "orientation": "horizontal",
+        "alt": "Logo SulAmérica",
+        "origin": "Logo oficial do convênio (site uort.com.br ou enviada pela agência)",
+        "authorization": "nao-requer",
+        "authorizationNotes": "",
+        "illustrative": false,
+        "campaignIds": [],
+        "specialties": [],
+        "archived": false,
+        "createdAt": "2026-11-10T12:00:00.000Z",
+        "createdBy": "Importação inicial"
+      },
+      {
+        "id": "convenio-proasa",
+        "name": "Logo Proasa",
+        "kind": "image",
+        "file": "media/convenio-proasa-25bf21cd00.webp",
+        "mime": "image/webp",
+        "width": 320,
+        "height": 78,
+        "bytes": 6306,
+        "category": "convenios",
+        "tags": [],
+        "orientation": "horizontal",
+        "alt": "Logo Proasa",
+        "origin": "Logo oficial do convênio (site uort.com.br ou enviada pela agência)",
+        "authorization": "nao-requer",
+        "authorizationNotes": "",
+        "illustrative": false,
+        "campaignIds": [],
+        "specialties": [],
+        "archived": false,
+        "createdAt": "2026-11-10T12:00:00.000Z",
+        "createdBy": "Importação inicial"
+      },
+      {
+        "id": "convenio-saude-caixa",
+        "name": "Logo Saúde Caixa",
+        "kind": "image",
+        "file": "media/convenio-saude-caixa-7666034a09.webp",
+        "mime": "image/webp",
+        "width": 307,
+        "height": 112,
+        "bytes": 4414,
+        "category": "convenios",
+        "tags": [],
+        "orientation": "horizontal",
+        "alt": "Logo Saúde Caixa",
+        "origin": "Logo oficial do convênio (site uort.com.br ou enviada pela agência)",
+        "authorization": "nao-requer",
+        "authorizationNotes": "",
+        "illustrative": false,
+        "campaignIds": [],
+        "specialties": [],
+        "archived": false,
+        "createdAt": "2026-11-10T12:00:00.000Z",
+        "createdBy": "Importação inicial"
+      },
+      {
+        "id": "convenio-postal-saude",
+        "name": "Logo Postal Saúde",
+        "kind": "image",
+        "file": "media/convenio-postal-saude-149cd3a483.webp",
+        "mime": "image/webp",
+        "width": 315,
+        "height": 46,
+        "bytes": 2946,
+        "category": "convenios",
+        "tags": [],
+        "orientation": "horizontal",
+        "alt": "Logo Postal Saúde",
+        "origin": "Logo oficial do convênio (site uort.com.br ou enviada pela agência)",
+        "authorization": "nao-requer",
+        "authorizationNotes": "",
+        "illustrative": false,
+        "campaignIds": [],
+        "specialties": [],
+        "archived": false,
+        "createdAt": "2026-11-10T12:00:00.000Z",
+        "createdBy": "Importação inicial"
+      },
+      {
+        "id": "convenio-seguros-unimed",
+        "name": "Logo Seguros Unimed",
+        "kind": "image",
+        "file": "media/convenio-seguros-unimed-fe3f9a281e.webp",
+        "mime": "image/webp",
+        "width": 130,
+        "height": 130,
+        "bytes": 2770,
+        "category": "convenios",
+        "tags": [],
+        "orientation": "quadrada",
+        "alt": "Logo Seguros Unimed",
+        "origin": "Logo oficial do convênio (site uort.com.br ou enviada pela agência)",
+        "authorization": "nao-requer",
+        "authorizationNotes": "",
+        "illustrative": false,
+        "campaignIds": [],
+        "specialties": [],
+        "archived": false,
+        "createdAt": "2026-11-10T12:00:00.000Z",
+        "createdBy": "Importação inicial"
+      },
+      {
+        "id": "convenio-geap",
+        "name": "Logo GEAP",
+        "kind": "image",
+        "file": "media/convenio-geap-612b0bffff.webp",
+        "mime": "image/webp",
+        "width": 137,
+        "height": 198,
+        "bytes": 4484,
+        "category": "convenios",
+        "tags": [],
+        "orientation": "vertical",
+        "alt": "Logo GEAP",
+        "origin": "Logo oficial do convênio (site uort.com.br ou enviada pela agência)",
+        "authorization": "nao-requer",
+        "authorizationNotes": "",
+        "illustrative": false,
+        "campaignIds": [],
+        "specialties": [],
+        "archived": false,
+        "createdAt": "2026-11-10T12:00:00.000Z",
+        "createdBy": "Importação inicial"
+      },
+      {
+        "id": "convenio-saude-para-todos",
+        "name": "Logo Cartão Saúde Para Todos",
+        "kind": "image",
+        "file": "media/convenio-saude-para-todos-bce2638d01.webp",
+        "mime": "image/webp",
+        "width": 263,
+        "height": 51,
+        "bytes": 3972,
+        "category": "convenios",
+        "tags": [],
+        "orientation": "horizontal",
+        "alt": "Logo Cartão Saúde Para Todos",
+        "origin": "Logo oficial do convênio (site uort.com.br ou enviada pela agência)",
+        "authorization": "nao-requer",
+        "authorizationNotes": "",
+        "illustrative": false,
+        "campaignIds": [],
+        "specialties": [],
+        "archived": false,
+        "createdAt": "2026-11-10T12:00:00.000Z",
+        "createdBy": "Importação inicial"
+      },
+      {
+        "id": "convenio-planassiste",
+        "name": "Logo PlanAssiste",
+        "kind": "image",
+        "file": "media/convenio-planassiste-de9d343515.webp",
+        "mime": "image/webp",
+        "width": 320,
+        "height": 212,
+        "bytes": 14140,
+        "category": "convenios",
+        "tags": [],
+        "orientation": "horizontal",
+        "alt": "Logo PlanAssiste",
+        "origin": "Logo oficial do convênio (site uort.com.br ou enviada pela agência)",
+        "authorization": "nao-requer",
+        "authorizationNotes": "",
+        "illustrative": false,
+        "campaignIds": [],
+        "specialties": [],
+        "archived": false,
+        "createdAt": "2026-11-10T12:00:00.000Z",
+        "createdBy": "Importação inicial"
+      },
+      {
+        "id": "convenio-petrobras",
+        "name": "Logo Saúde Petrobras",
+        "kind": "image",
+        "file": "media/convenio-petrobras-590dd16f14.webp",
+        "mime": "image/webp",
+        "width": 320,
+        "height": 53,
+        "bytes": 3322,
+        "category": "convenios",
+        "tags": [],
+        "orientation": "horizontal",
+        "alt": "Logo Saúde Petrobras",
+        "origin": "Logo oficial do convênio (site uort.com.br ou enviada pela agência)",
+        "authorization": "nao-requer",
+        "authorizationNotes": "",
+        "illustrative": false,
+        "campaignIds": [],
+        "specialties": [],
+        "archived": false,
+        "createdAt": "2026-11-10T12:00:00.000Z",
+        "createdBy": "Importação inicial"
+      },
+      {
+        "id": "convenio-prosocial",
+        "name": "Logo ProSocial",
+        "kind": "image",
+        "file": "media/convenio-prosocial-ca5d70c8de.webp",
+        "mime": "image/webp",
+        "width": 320,
+        "height": 351,
+        "bytes": 11596,
+        "category": "convenios",
+        "tags": [],
+        "orientation": "vertical",
+        "alt": "Logo ProSocial",
+        "origin": "Logo oficial do convênio (site uort.com.br ou enviada pela agência)",
+        "authorization": "nao-requer",
+        "authorizationNotes": "",
+        "illustrative": false,
+        "campaignIds": [],
+        "specialties": [],
+        "archived": false,
+        "createdAt": "2026-11-10T12:00:00.000Z",
+        "createdBy": "Importação inicial"
+      },
+      {
+        "id": "convenio-nordeste-saude",
+        "name": "Logo Nordeste Saúde",
+        "kind": "image",
+        "file": "media/convenio-nordeste-saude-0a7ef73d26.webp",
+        "mime": "image/webp",
+        "width": 320,
+        "height": 89,
+        "bytes": 10038,
+        "category": "convenios",
+        "tags": [],
+        "orientation": "horizontal",
+        "alt": "Logo Nordeste Saúde",
+        "origin": "Logo oficial do convênio (site uort.com.br ou enviada pela agência)",
+        "authorization": "nao-requer",
+        "authorizationNotes": "",
+        "illustrative": false,
+        "campaignIds": [],
+        "specialties": [],
+        "archived": false,
+        "createdAt": "2026-11-10T12:00:00.000Z",
+        "createdBy": "Importação inicial"
+      }
+    ]
+  }
+}
