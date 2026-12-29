@@ -494,23 +494,38 @@ export function ContactLine({
   delay = 0.9,
   which = "both",
   direction = "row",
+  noteBelow = false,
 }: {
   ctx: InstitutionalContext;
   size?: number;
   delay?: number;
   which?: "both" | "phone" | "whatsapp";
   direction?: "row" | "column";
+  /** Legenda (ex.: "Telefone e WhatsApp") abaixo do número, para espaços estreitos. */
+  noteBelow?: boolean;
 }) {
-  const items = [
-    which !== "whatsapp" && ctx.phone ? { icon: <PhoneIcon size={size * 0.9} />, label: ctx.phone } : null,
-    which !== "phone" && ctx.whatsapp ? { icon: <ChatIcon size={size * 0.9} />, label: ctx.whatsapp } : null,
-  ].filter(Boolean) as { icon: ReactNode; label: string }[];
+  const digits = (s: string) => s.replace(/\D/g, "").replace(/^55/, "");
+  // Mesmo número para ligação e WhatsApp: uma única linha, com os dois ícones.
+  const shared = Boolean(ctx.phone && ctx.whatsapp && digits(ctx.phone) === digits(ctx.whatsapp));
+  const items = (
+    shared
+      ? [{ icon: [<PhoneIcon key="p" size={size * 0.9} />, <ChatIcon key="w" size={size * 0.9} />], label: ctx.phone, note: "Telefone e WhatsApp" }]
+      : [
+          which !== "whatsapp" && ctx.phone ? { icon: <PhoneIcon size={size * 0.9} />, label: ctx.phone } : null,
+          which !== "phone" && ctx.whatsapp ? { icon: <ChatIcon size={size * 0.9} />, label: ctx.whatsapp } : null,
+        ]
+  ).filter(Boolean) as { icon: ReactNode; label: string; note?: string }[];
   return (
     <FadeUp delay={delay} y={12} style={{ display: "flex", flexDirection: direction, gap: direction === "row" ? size * 1.4 : size * 0.5 }}>
       {items.map((it, i) => (
         <div key={i} style={{ display: "flex", alignItems: "center", gap: size * 0.45, color: "var(--fg)" }}>
-          <span style={{ color: "var(--accent)", display: "flex" }}>{it.icon}</span>
-          <span style={{ fontFamily: "var(--font-display)", fontWeight: 500, fontSize: size, letterSpacing: "-0.01em", fontVariantNumeric: "tabular-nums" }}>{it.label}</span>
+          <span style={{ color: "var(--accent)", display: "flex", gap: size * 0.25 }}>{it.icon}</span>
+          <span style={{ display: "flex", flexDirection: noteBelow ? "column" : "row", alignItems: noteBelow ? "flex-start" : "center", gap: noteBelow ? size * 0.1 : size * 0.45 }}>
+            <span style={{ fontFamily: "var(--font-display)", fontWeight: 500, fontSize: size, letterSpacing: "-0.01em", fontVariantNumeric: "tabular-nums", whiteSpace: "nowrap" }}>{it.label}</span>
+            {it.note && (
+              <span style={{ fontFamily: "var(--font-body)", fontWeight: 500, fontSize: size * 0.55, color: "var(--muted)", whiteSpace: "nowrap" }}>{it.note}</span>
+            )}
+          </span>
         </div>
       ))}
     </FadeUp>

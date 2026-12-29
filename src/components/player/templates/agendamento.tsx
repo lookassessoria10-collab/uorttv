@@ -93,7 +93,7 @@ function V({ p, ctx, W, H: HH, pad }: TemplateProps) {
           </FadeUp>
         )}
         <div style={{ marginTop: 20 }}>
-          <ContactLine ctx={ctx} size={60} delay={1.1} direction="column" />
+          <ContactLine ctx={ctx} size={60} delay={1.1} direction="column" noteBelow />
         </div>
       </div>
       {qr ? (

@@ -407,7 +407,7 @@ export const settingsSchema = z.object({
     phone: shortText(30),
     phoneE164: shortText(20),
     whatsapp: shortText(30),
-    whatsappNumber: z.string().regex(/^\d{12,13}$/, "Somente números com DDI e DDD (ex.: 5571999930498)."),
+    whatsappNumber: z.string().regex(/^\d{12,13}$/, "Somente números com DDI e DDD (ex.: 557130111719)."),
     whatsappMessage: shortText(200).default(""),
     email: shortText(120).default(""),
   }),

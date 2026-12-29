@@ -161,10 +161,10 @@ export default function ConfiguracoesPage() {
               <Field label="Telefone (internacional)">
                 <TextInput value={s.contact.phoneE164} onChange={(e) => set((x) => void (x.contact.phoneE164 = e.target.value))} />
               </Field>
-              <Field label="WhatsApp (exibição)" hint="Formato: (71) 99993-0498">
+              <Field label="WhatsApp (exibição)" hint="Se for o mesmo número do telefone, as TVs mostram uma única linha.">
                 <TextInput value={s.contact.whatsapp} onChange={(e) => set((x) => void (x.contact.whatsapp = e.target.value))} />
               </Field>
-              <Field label="WhatsApp (somente números, com 55 e DDD)" hint={/^\d{12,13}$/.test(s.contact.whatsappNumber) ? "Número válido." : "Use 12 ou 13 dígitos, ex.: 5571999930498"}>
+              <Field label="WhatsApp (somente números, com 55 e DDD)" hint={/^\d{12,13}$/.test(s.contact.whatsappNumber) ? "Número válido." : "Use 12 ou 13 dígitos, ex.: 557130111719"}>
                 <TextInput value={s.contact.whatsappNumber} onChange={(e) => set((x) => void (x.contact.whatsappNumber = e.target.value.replace(/\D/g, "")))} />
               </Field>
               <Field label="Mensagem inicial do WhatsApp" className="sm:col-span-2">
