@@ -1,7 +1,7 @@
 {
-  "version": 1,
-  "versionId": "v1-inicial",
-  "publishedAt": "2026-11-10T12:00:00.000Z",
+  "version": 2,
+  "versionId": "v2-202612291355",
+  "publishedAt": "2026-12-29T13:55:26.175Z",
   "data": {
     "schemaVersion": 1,
     "settings": {
@@ -2469,6 +2469,22 @@
     ]
   },
   "history": [
+    {
+      "version": 2,
+      "versionId": "v2-202612291355",
+      "publishedAt": "2026-12-29T13:55:26.175Z",
+      "publishedBy": "Ajuste solicitado pela agência",
+      "notes": "Contato único: (71) 3011-1719 para telefone e WhatsApp.",
+      "scope": {
+        "screenIds": [
+          "tv-recepcao",
+          "tv-corredor",
+          "tv-espera"
+        ],
+        "campaigns": false,
+        "settings": true
+      }
+    },
     {
       "version": 1,
       "versionId": "v1-inicial",
